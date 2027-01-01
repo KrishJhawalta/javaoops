@@ -3,7 +3,6 @@ class Animal{
     System.out.println("Eating");
   }
 
-
 }
 public class class1{
 public static void main(String[]args){
